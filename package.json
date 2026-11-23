@@ -1,0 +1,15 @@
+{
+  "name": "celcar-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Angente da Cel-Car Veiculo no WhatsApp",
+  "main": "bot.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.19",
+    "qrcode": "^1.5.4",
+    "pino": "^9.6.0"
+  }
+}
